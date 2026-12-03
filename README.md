@@ -1,6 +1,6 @@
 # Rus Dili Tədris Proqramı
 
 7–12 yaş arası uşaqlar üçün rus dili tədris saytı.
-AN Psixoloji Dəstək və Reabilitasiya Mərkəzi.
+SECURITY GROUP.
 
 [By security_group](https://aze-ai.az)
